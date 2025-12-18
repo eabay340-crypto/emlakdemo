@@ -1,0 +1,21 @@
+{
+  "name": "emlak-demo-site",
+  "version": "1.0.0",
+  "description": "Lüks Gayrimenkul Demo Web Sitesi",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "keywords": [
+    "emlak",
+    "gayrimenkul",
+    "demo",
+    "vercel"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
